@@ -24,7 +24,7 @@ fn main() {
 
     match args.day {
         1 => {
-            solver_1::solve(inputs, !args.part2);
+            println!("Solution: {}", solver_1::solve(inputs, !args.part2));
         }
         _ => {
             eprintln!("No solution for day {} available", args.day);

@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-pub fn solve(inputs: String, max: bool) {
+pub fn solve(inputs: String, max: bool) -> u32 {
     let numbers: Vec<u32> = inputs.lines().map(|x| x.parse::<u32>().unwrap()).collect();
     let mut numbers_count: HashMap<u32, u32> = HashMap::new();
     for n in numbers {
@@ -17,5 +17,5 @@ pub fn solve(inputs: String, max: bool) {
         res *= key;
         numbers_count.remove(&key).unwrap();
     }
-    println!("{}", res);
+    res
 }

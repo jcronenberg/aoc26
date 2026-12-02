@@ -2,6 +2,7 @@ use clap::Parser;
 use std::process::exit;
 
 mod solver_1;
+mod solver_2;
 
 /// Solve Advent of Code puzzles
 #[derive(Parser, Debug)]
@@ -25,6 +26,13 @@ fn main() {
     match args.day {
         1 => {
             println!("Solution: {}", solver_1::solve(inputs, !args.part2));
+        }
+        2 => {
+            if !args.part2 {
+                println!("Solution: {}", solver_2::solve(inputs));
+            } else {
+                println!("Solution: {}", solver_2::solve_max(inputs));
+            }
         }
         _ => {
             eprintln!("No solution for day {} available", args.day);

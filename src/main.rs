@@ -3,6 +3,7 @@ use std::process::exit;
 
 mod solver_1;
 mod solver_2;
+mod solver_3;
 
 /// Solve Advent of Code puzzles
 #[derive(Parser, Debug)]
@@ -33,6 +34,9 @@ fn main() {
             } else {
                 println!("Solution: {}", solver_2::solve_max(inputs));
             }
+        }
+        3 => {
+            println!("Solution: {}", solver_3::solve(inputs, args.part2));
         }
         _ => {
             eprintln!("No solution for day {} available", args.day);

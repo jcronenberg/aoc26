@@ -44,22 +44,3 @@ pub fn solve_max(inputs: String) -> u32 {
         }
     }
 }
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn test_solve() {
-        assert_eq!(solve("roygbv".to_string()), 11);
-        assert_eq!(solve("vbgyor".to_string()), 30);
-        assert_eq!(solve("vvvvvv".to_string()), 35);
-    }
-
-    #[test]
-    fn test_solve_max() {
-        assert_eq!(solve_max("vrvbvg".to_string()), 33);
-        assert_eq!(solve_max("groovyyoyo".to_string()), 55);
-        assert_eq!(solve_max("roygbvroygbvroygbv".to_string()), 103);
-    }
-}

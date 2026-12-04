@@ -5,6 +5,10 @@ mod solver_1;
 mod solver_2;
 mod solver_3;
 
+// Tests aren't shipped with the repo.
+#[cfg(test)]
+mod tests;
+
 /// Solve Advent of Code puzzles
 #[derive(Parser, Debug)]
 #[command(version, about, long_about = None)]

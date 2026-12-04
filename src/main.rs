@@ -4,6 +4,7 @@ use std::process::exit;
 mod solver_1;
 mod solver_2;
 mod solver_3;
+mod solver_4;
 
 // Tests aren't shipped with the repo.
 #[cfg(test)]
@@ -41,6 +42,9 @@ fn main() {
         }
         3 => {
             println!("Solution: {}", solver_3::solve(inputs, args.part2));
+        }
+        4 => {
+            println!("Solution: {}", solver_4::solve(inputs, args.part2));
         }
         _ => {
             eprintln!("No solution for day {} available", args.day);

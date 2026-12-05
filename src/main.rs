@@ -5,6 +5,7 @@ mod solver_1;
 mod solver_2;
 mod solver_3;
 mod solver_4;
+mod solver_5;
 
 // Tests aren't shipped with the repo.
 #[cfg(test)]
@@ -45,6 +46,9 @@ fn main() {
         }
         4 => {
             println!("Solution: {}", solver_4::solve(inputs, args.part2));
+        }
+        5 => {
+            println!("Solution: {}", solver_5::solve(inputs, args.part2));
         }
         _ => {
             eprintln!("No solution for day {} available", args.day);

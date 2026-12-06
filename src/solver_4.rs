@@ -15,7 +15,8 @@ pub fn find_barcodes(inputs: String) -> u32 {
 
             // div_ceil because otherwise it can miss chars
             for window_offset in 0..line.len().div_ceil(window_size) {
-                for (inner_offset, window_inner) in window.iter_mut().enumerate().take(window_size) {
+                for (inner_offset, window_inner) in window.iter_mut().enumerate().take(window_size)
+                {
                     let line_pos = window_offset * window_size + inner_offset;
                     // Need to exit early because div_ceil could count over
                     if line_pos >= line.len() {

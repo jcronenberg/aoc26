@@ -1,11 +1,12 @@
 use clap::Parser;
-use std::process::exit;
+use std::{collections::HashMap, process::exit};
 
 mod solver_1;
 mod solver_2;
 mod solver_3;
 mod solver_4;
 mod solver_5;
+mod solver_6;
 
 // Tests aren't shipped with the repo.
 #[cfg(test)]
@@ -49,6 +50,18 @@ fn main() {
         }
         5 => {
             println!("Solution: {}", solver_5::solve(inputs, args.part2));
+        }
+        6 => {
+            if !args.part2 {
+                println!("Solution: {}", solver_6::solve(inputs));
+            } else {
+                let coords: HashMap<u32, [i32; 2]> =
+                    HashMap::from([(1, [47, 30]), (2, [29, 59]), (3, [56, 35])]);
+                println!(
+                    "Solution: {:?}",
+                    solver_6::solve_part2(inputs, 2026, coords)
+                );
+            }
         }
         _ => {
             eprintln!("No solution for day {} available", args.day);
